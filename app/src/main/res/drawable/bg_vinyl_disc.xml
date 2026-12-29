@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer vinyl record rim -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#08070C" />
+            <stroke
+                android:width="2dp"
+                android:color="#40F5B942" />
+        </shape>
+    </item>
+    <!-- Subtle inner groove -->
+    <item
+        android:bottom="4dp"
+        android:left="4dp"
+        android:right="4dp"
+        android:top="4dp">
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+            <stroke
+                android:width="0.75dp"
+                android:color="#33FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

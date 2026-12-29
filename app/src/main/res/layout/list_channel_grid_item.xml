@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/itemRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    android:background="@drawable/bg_video_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:minWidth="@dimen/channel_item_grid_min_width"
+    android:padding="12dp">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/itemThumbnailView"
+        android:layout_width="76dp"
+        android:layout_height="76dp"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="2dp"
+        android:contentDescription="@string/detail_uploader_thumbnail_view_description"
+        android:src="@drawable/placeholder_person"
+        app:shapeAppearance="@style/CircularImageView"
+        tools:ignore="RtlHardcoded" />
+
+    <TextView
+        android:id="@+id/itemTitleView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/itemThumbnailView"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:lines="1"
+        android:textColor="@color/ss_text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        tools:ignore="RtlHardcoded"
+        tools:text="Channel Title" />
+
+    <TextView
+        android:id="@+id/itemAdditionalDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/itemTitleView"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="2dp"
+        android:gravity="center"
+        android:lines="1"
+        android:textColor="@color/ss_text_secondary"
+        android:textSize="11sp"
+        tools:ignore="RtlHardcoded"
+        tools:text="10M subscribers • 100 videos" />
+
+    <TextView
+        android:id="@+id/itemChannelDescriptionView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/itemAdditionalDetails"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="3dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="2"
+        android:textColor="@color/ss_text_muted"
+        android:textSize="10.5sp"
+        tools:ignore="RtlHardcoded"
+        tools:text="@tools:sample/lorem/random" />
+
+</RelativeLayout>

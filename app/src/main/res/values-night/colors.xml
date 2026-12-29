@@ -1,0 +1,4 @@
+<resources>
+    <color name="contrastColor">@color/ss_text_primary</color>
+    <color name="defaultIconTint">@color/ss_text_primary</color>
+</resources>

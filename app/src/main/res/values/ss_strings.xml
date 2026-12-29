@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ss_brand_prefix">SS Sanvi</string>
+    <string name="ss_brand_wordmark">Music</string>
+    <string name="ss_top_bar_title">SS Sanvi Music</string>
+    <string name="ss_music_home_title">Music</string>
+    <string name="ss_featured_kicker">MUSIC FIRST</string>
+    <string name="ss_featured_title">SS Sanvi Music</string>
+    <string name="ss_featured_subtitle">Trending India songs, Hindi hits &amp; bhajans — background audio ready.</string>
+    <string name="ss_featured_cta">Search Songs</string>
+    <string name="ss_nav_home">Music</string>
+    <string name="ss_nav_search">Search</string>
+    <string name="ss_nav_saved">Saved</string>
+    <string name="ss_nav_history">History</string>
+    <string name="ss_nav_subscriptions">Channels</string>
+    <string name="ss_category_all">All</string>
+    <string name="ss_empty_music_title">No songs available right now</string>
+    <string name="ss_empty_music_subtitle">Tap Retry to load trending music from India.</string>
+    <string name="ss_no_internet_title">No internet connection</string>
+    <string name="ss_no_internet_subtitle">Check your Wi-Fi or mobile data and try again.</string>
+    <string name="ss_loading_music">Curating fresh music…</string>
+    <string name="ss_switch_to_audio">Switch to audio mode</string>
+    <string name="ss_switch_to_video">Switch to video mode</string>
+    <string name="ss_download_song">Download audio or video</string>
+    <string name="ss_mode_audio_label">Audio</string>
+    <string name="ss_mode_video_label">Video</string>
+</resources>

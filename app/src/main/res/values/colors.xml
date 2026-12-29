@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="contrastColor">@color/ss_text_primary</color>
+    <color name="defaultIconTint">@color/ss_text_primary</color>
+
+    <color name="ic_launcher_background">#080C0F</color>
+
+    <!-- SS Sanvi Music — Obsidian & Gold Palette -->
+    <color name="ss_obsidian_bg">#0B0A10</color>
+    <color name="ss_charcoal_header">#110F18</color>
+    <color name="ss_surface_card">#17151F</color>
+    <color name="ss_surface_elevated">#1E1B28</color>
+    <color name="ss_surface_pill">#262333</color>
+    <color name="ss_border_subtle">#20FFFFFF</color>
+    <color name="ss_border_strong">#40F5B942</color>
+    <color name="ss_border_gold_soft">#33F5B942</color>
+    <color name="ss_text_primary">#FBF7F0</color>
+    <color name="ss_text_secondary">#B7B1C2</color>
+    <color name="ss_text_muted">#837C90</color>
+    <!-- Legacy token aliases mapped to gold so no red/rose surfaces remain -->
+    <color name="ss_accent_rose">#F5B942</color>
+    <color name="ss_accent_magenta">#D99A2B</color>
+    <color name="ss_accent_violet">#B7B1C2</color>
+    <color name="ss_accent_gold">#F5B942</color>
+    <color name="ss_accent_gold_light">#FFE08C</color>
+    <color name="ss_accent_gold_dark">#C98E1F</color>
+    <color name="ss_accent_soft">#29F5B942</color>
+
+    <color name="placeholder_background">#17151F</color>
+    <color name="placeholder_foreground">#302C3D</color>
+
+    <!-- Light Theme (available if user switches in Settings) -->
+    <color name="light_background_color">#F7F4EE</color>
+    <color name="light_dialog_background_color">#FFFFFF</color>
+    <color name="light_settings_accent_color">#B88318</color>
+    <color name="light_separator_color">#1A0B0A10</color>
+    <color name="light_ripple_color">#28F5B942</color>
+    <color name="light_selected_color">#1AF5B942</color>
+    <color name="light_contrast_background_color">#120B0A10</color>
+    <color name="light_shadow_start_color">#38000000</color>
+    <color name="light_license_background_color">#FFFFFF</color>
+    <color name="light_license_text_color">#17151F</color>
+    <color name="light_card_item_background_color">#FFFFFF</color>
+    <color name="light_card_item_contrast_color">#EDE8DF</color>
+    <color name="light_border_color">#1F0B0A10</color>
+
+    <!-- Dark Theme (Default SS Sanvi Music Experience) -->
+    <color name="dark_background_color">#0B0A10</color>
+    <color name="dark_dialog_background_color">#17151F</color>
+    <color name="dark_settings_accent_color">#F5B942</color>
+    <color name="dark_separator_color">#1AFFFFFF</color>
+    <color name="dark_ripple_color">#33F5B942</color>
+    <color name="dark_selected_color">#26F5B942</color>
+    <color name="dark_contrast_background_color">#17151F</color>
+    <color name="dark_shadow_start_color">#B3000000</color>
+    <color name="dark_license_background_color">#17151F</color>
+    <color name="dark_license_text_color">#FBF7F0</color>
+    <color name="dark_queue_background_color">#EB0B0A10</color>
+    <color name="dark_card_item_background_color">#17151F</color>
+    <color name="dark_card_item_contrast_color">#221F2E</color>
+    <color name="dark_border_color">#24FFFFFF</color>
+
+    <!-- Black Theme (Pure OLED Obsidian) -->
+    <color name="black_background_color">#000000</color>
+    <color name="black_settings_accent_color">@color/ss_accent_gold</color>
+    <color name="black_separator_color">#1CFFFFFF</color>
+    <color name="black_contrast_background_color">#110F18</color>
+    <color name="black_card_item_background_color">#0E0D14</color>
+    <color name="black_card_item_contrast_color">#1A1724</color>
+    <color name="black_border_color">#20FFFFFF</color>
+
+    <!-- Miscellaneous -->
+    <color name="queue_background_color">@color/dark_queue_background_color</color>
+    <color name="drawer_header_font_color">#FBF7F0</color>
+    <color name="duration_background_color">#CC0B0A10</color>
+    <color name="live_duration_background_color">#E6D99A2B</color>
+    <color name="playlist_stream_count_background_color">#E60B0A10</color>
+    <color name="duration_text_color">#FBF7F0</color>
+    <color name="video_overlay_color">#8C050408</color>
+
+    <color name="subscribe_text_color">#0B0A10</color>
+    <color name="subscribed_background_color">#262333</color>
+    <color name="subscribed_text_color">#B7B1C2</color>
+
+    <color name="transparent_background_color">#00000000</color>
+    <color name="selected_background_color">#33F5B942</color>
+
+    <!-- GigaGet theme -->
+    <color name="bluegray">#C98E1F</color>
+
+    <!-- GigaGet download Theme colors -->
+    <color name="audio_left_to_load_color">#2A2638</color>
+    <color name="audio_already_load_color">#F5B942</color>
+    <color name="video_left_to_load_color">#2E261C</color>
+    <color name="video_already_load_color">#D99A2B</color>
+    <color name="subtitle_left_to_load_color">#1E1B28</color>
+    <color name="subtitle_already_load_color">#B7B1C2</color>
+
+    <!-- Component colors -->
+    <color name="white">#FBF7F0</color>
+    <color name="white_secondary">#B7B1C2</color>
+    <color name="gray">#837C90</color>
+    <color name="black">#000000</color>
+
+</resources>
